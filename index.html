@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — بارق - مواقيت الصلاة والقرآن (Bariq)</title>
+  <meta name="description" content="Official Privacy Policy for بارق - مواقيت الصلاة والقرآن (Bariq) Android application." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #041913;
+      --bg-card: #06251d;
+      --bg-soft: #0a3126;
+      --gold: #d4af37;
+      --gold-light: #f3da8a;
+      --cream: #f5ebd6;
+      --muted: #b8c7c1;
+      --border: rgba(212, 175, 55, 0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: radial-gradient(circle at top center, #093529 0%, var(--bg-deep) 65%);
+      color: var(--cream);
+      font-family: 'Cairo', 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.85;
+      padding: 28px 16px 64px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: linear-gradient(145deg, rgba(8, 48, 37, 0.96), rgba(4, 24, 18, 0.98));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.45);
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      color: var(--gold-light);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: 'Amiri', 'Cairo', serif;
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      color: var(--gold-light);
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 720px;
+      margin: 0 auto 20px;
+    }
+
+    .nav-pills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .nav-pills a {
+      text-decoration: none;
+      padding: 9px 22px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .nav-pills a:hover {
+      transform: translateY(-1px);
+      border-color: var(--gold);
+    }
+
+    .policy-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px 28px;
+      margin-bottom: 26px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.32);
+    }
+
+    .rtl {
+      direction: rtl;
+      text-align: right;
+    }
+
+    .ltr {
+      direction: ltr;
+      text-align: left;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--bg-deep);
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-family: 'Amiri', 'Cairo', serif;
+      color: var(--gold-light);
+      font-size: 1.65rem;
+      margin-bottom: 8px;
+    }
+
+    .ltr h2 {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 1.5rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+    }
+
+    h3 {
+      color: var(--gold-light);
+      font-size: 1.15rem;
+      margin: 22px 0 10px;
+    }
+
+    p {
+      color: var(--cream);
+      margin-bottom: 12px;
+      font-size: 0.98rem;
+    }
+
+    ul {
+      padding-inline-start: 22px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: var(--cream);
+      font-size: 0.96rem;
+    }
+
+    strong {
+      color: #fff6dc;
+    }
+
+    a.inline {
+      color: var(--gold-light);
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background: rgba(2, 17, 13, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-top: 14px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 18px;
+    }
+
+    @media (max-width: 600px) {
+      .hero, .policy-card {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero rtl">
+      <div class="badge">الوثيقة الرسمية لسياسة الخصوصية • Official Privacy Policy</div>
+      <h1>بارق - مواقيت الصلاة والقرآن (Bariq)</h1>
+      <p>
+        توضح هذه الصفحة سياسة الخصوصية الرسمية لتطبيق <strong>بارق - مواقيت الصلاة والقرآن (Bariq)</strong>
+        على متجر Google Play باللغتين العربية والإنجليزية.
+      </p>
+      <nav class="nav-pills" aria-label="Language navigation">
+        <a href="#ar">النسخة العربية</a>
+        <a href="#en">English Version</a>
+      </nav>
+    </header>
+
+    <!-- ARABIC SECTION -->
+    <section id="ar" class="policy-card rtl" lang="ar">
+      <span class="section-tag">العربية</span>
+      <h2>سياسة الخصوصية لتطبيق «بارق - مواقيت الصلاة والقرآن» (Bariq)</h2>
+      <div class="meta">
+        آخر تحديث: 14 ديسمبر 2026 &nbsp;|&nbsp; التطبيق: بارق - مواقيت الصلاة والقرآن (Bariq) &nbsp;|&nbsp; البلد: الأردن
+      </div>
+
+      <p>
+        نلتزم في تطبيق <strong>بارق - مواقيت الصلاة والقرآن (Bariq)</strong> باحترام خصوصية المستخدمين وحماية بياناتهم.
+        تشرح هذه السياسة نوع المعلومات التي يطلبها التطبيق، والغرض من كل إذن، وكيفية التعامل مع البيانات والخدمات
+        الخارجية عند استخدامك للتطبيق.
+      </p>
+
+      <h3>1. المعلومات والأذونات التي يستخدمها التطبيق</h3>
+      <ul>
+        <li>
+          <strong>الموقع الجغرافي التقريبي والدقيق (Location):</strong> يُستخدم حصراً أثناء استخدام التطبيق لحساب مواقيت
+          الصلاة الدقيقة واتجاه القبلة حسب موقعك الحالي، كما يمكنك اختيار دولتك أو مدينتك يدوياً دون تفعيل الـ GPS.
+          لا نبيع بيانات موقعك ولا نخزن سجل تحركاتك على خوادمنا.
+        </li>
+        <li>
+          <strong>الميكروفون والتعرّف الصوتي (Microphone):</strong> يُستخدم فقط عند طلبك التحدث الصوتي مع المساعد المحلي
+          «أنيس» أو تسجيل تأملاتك وتدبراتك الصوتية الشخصية المحفوظة محلياً على جهازك.
+        </li>
+        <li>
+          <strong>الصور والوسائط والتخزين (Storage / Photos):</strong> يُستخدم فقط عندما تختار رفع صورة شخصية من معرض
+          الهاتف أو حفظ/مشاركة تقارير الإنجاز (PDF) الخاصة بك.
+        </li>
+        <li>
+          <strong>الإشعارات والمنبّهات الدقيقة (Notifications &amp; Exact Alarms):</strong> تُستخدم لإطلاق تنبيهات الأذان،
+          وتذكير الورد اليومي، والتذكيرات التي يضبطها المستخدم محلياً.
+        </li>
+        <li>
+          <strong>مستشعر البوصلة (Compass Sensor):</strong> يُستخدم محلياً على الجهاز لتوجيه بوصلة القبلة بدقة.
+        </li>
+      </ul>
+
+      <h3>2. البيانات المحفوظة محلياً والمساعد المحلي «أنيس»</h3>
+      <p>
+        تُخزّن بياناتك الشخصية مثل الاسم، تقدم الختمة والورد، العلامات المرجعية، التظليلات، سجل الصلوات في الديوان،
+        والتذكيرات محلياً على جهازك. كما يعمل المساعد «أنيس» ومحرك البحث في القرآن والتفسير والأحاديث والأذكار
+        <strong>محلياً على الجهاز بدون إنترنت</strong> دون إرسال استفساراتك إلى خوادم ذكاء اصطناعي خارجية.
+      </p>
+
+      <h3>3. خدمات الجهات الخارجية (Third-Party Services)</h3>
+      <ul>
+        <li>
+          <strong>إعلانات Google AdMob:</strong> يعرض التطبيق إعلانات محدودة غير مزعجة (وتُستثنى شاشات قراءة القرآن).
+          قد يستخدم AdMob مُعرّف الإعلانات ومعلومات الجهاز لقياس الأداء وعرض الإعلانات وفق
+          <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>
+          ونموذج موافقة المستخدمين (UMP).
+        </li>
+        <li>
+          <strong>تسجيل الدخول بـ Google وخدمة Google Drive للنسخ الاحتياطي:</strong> ميزة اختيارية تتيح لك بمبادرة منك
+          حفظ نسخة احتياطية من ختماتك وإعداداتك وتلاوتك داخل مساحتك الخاصة على Google Drive واستعادتها عند تغيير الهاتف.
+          لا يطّلع المطور على ملفاتك الأخرى في Drive.
+        </li>
+        <li>
+          <strong>بث التلاوات الصوتية:</strong> عند تشغيل الاستماع الصوتي لآيات القرآن الكريم، يتصل التطبيق بالإنترنت لجلب
+          ملفات التلاوة الصوتية.
+        </li>
+      </ul>
+
+      <h3>4. حذف البيانات والتحكم بها</h3>
+      <p>
+        يمكنك في أي وقت مسح كافة البيانات المخزنة محلياً من إعدادات الهاتف أو إلغاء تثبيت التطبيق، كما يمكنك تسجيل الخروج
+        من Google Drive وحذف بيانات النسخ الاحتياطي المرتبطة بالتطبيق من إعدادات حسابك في Google، أو التواصل معنا للمساعدة.
+      </p>
+
+      <h3>5. خصوصية الأطفال</h3>
+      <p>
+        لا يستهدف التطبيق الأطفال دون سن 13 عاماً ولا يجمع عن علم أي معلومات تعريف شخصية من الأطفال دون هذا السن.
+      </p>
+
+      <h3>6. التعديلات على سياسة الخصوصية والتواصل معنا</h3>
+      <p>
+        قد نقوم بتحديث سياسة الخصوصية هذه عند إضافة مزايا جديدة، وسيتم نشر أي تحديث مباشرة على هذه الصفحة مع تحديث التاريخ أعلاه.
+      </p>
+      <div class="contact-box">
+        <strong>التواصل بخصوص تطبيق بارق - مواقيت الصلاة والقرآن (Bariq):</strong><br />
+        البريد الإلكتروني: <a class="inline" href="mailto:masarislamyapp@gmail.com">masarislamyapp@gmail.com</a>
+      </div>
+    </section>
+
+    <!-- ENGLISH SECTION -->
+    <section id="en" class="policy-card ltr" lang="en">
+      <span class="section-tag">English</span>
+      <h2>Privacy Policy for بارق - مواقيت الصلاة والقرآن (Bariq)</h2>
+      <div class="meta">
+        Last updated: December 14, 2026 &nbsp;|&nbsp; App: بارق - مواقيت الصلاة والقرآن (Bariq) &nbsp;|&nbsp; Country: Jordan
+      </div>
+
+      <p>
+        This Privacy Policy explains how <strong>بارق - مواقيت الصلاة والقرآن (Bariq)</strong> handles user information,
+        device permissions, and third-party services when you use the mobile application available on Google Play.
+      </p>
+
+      <h3>1. Permissions and Information Used by the App</h3>
+      <ul>
+        <li>
+          <strong>Location Data (Approximate and Precise):</strong> Used solely while using the app to calculate accurate
+          Islamic prayer times and Qibla direction. You may also choose your country or city manually without enabling GPS.
+          We do not sell or store your location history on our servers.
+        </li>
+        <li>
+          <strong>Microphone &amp; Speech Recognition:</strong> Accessed only when you choose to use voice commands with the
+          local assistant ("Anis") or record personal audio reflections stored locally on your device.
+        </li>
+        <li>
+          <strong>Photos &amp; Storage Access:</strong> Used only when you pick a custom profile avatar from your gallery or
+          export/share your personal PDF progress reports.
+        </li>
+        <li>
+          <strong>Notifications &amp; Exact Alarms:</strong> Used to deliver scheduled Adhan alerts, Quran reading reminders,
+          and local reminders created by you.
+        </li>
+        <li>
+          <strong>Compass Sensor:</strong> Used locally on your device to orient the Qibla compass.
+        </li>
+      </ul>
+
+      <h3>2. On-Device Storage &amp; Offline Local Search</h3>
+      <p>
+        Your profile name, Quran reading progress, bookmarks, highlights, daily worship logs, and reminders are stored
+        locally on your device. Built-in Quran, Tafsir, Hadith, Adhkar search, and the local assistant ("Anis") run
+        <strong>entirely on-device without internet</strong> and do not send your queries to external AI servers.
+      </p>
+
+      <h3>3. Third-Party Services</h3>
+      <ul>
+        <li>
+          <strong>Google AdMob:</strong> Displays limited banner advertisements (excluded from Quran reading screens) and may
+          process Advertising ID or device identifiers in accordance with the
+          <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+          and Google User Messaging Platform (UMP) consent requirements.
+        </li>
+        <li>
+          <strong>Google Sign-In &amp; Google Drive Backup:</strong> Optional user-initiated cloud backup allowing you to
+          save and restore your app progress, notes, and settings inside your own private Google Drive app space. We cannot
+          access unrelated files on your Google Drive.
+        </li>
+        <li>
+          <strong>Quran Audio Streaming:</strong> Internet access is used when you choose to stream audio recitations of the
+          Holy Quran.
+        </li>
+      </ul>
+
+      <h3>4. Data Retention and Deletion</h3>
+      <p>
+        You may delete all locally stored data at any time by clearing the app's storage in Android Settings or uninstalling
+        <strong>بارق - مواقيت الصلاة والقرآن (Bariq)</strong>. If you enabled optional Google Drive backup, you can sign out
+        inside the app and revoke/delete app backup data from your Google Account settings.
+      </p>
+
+      <h3>5. Children's Privacy</h3>
+      <p>
+        <strong>بارق - مواقيت الصلاة والقرآن (Bariq)</strong> does not knowingly collect personally identifiable information
+        from anyone under the age of 13. If you believe a child has provided personal data, please contact us so we can
+        promptly address it.
+      </p>
+
+      <h3>6. Changes &amp; Contact Information</h3>
+      <p>
+        We may update this Privacy Policy from time to time by posting the revised version on this page with an updated date.
+      </p>
+      <div class="contact-box">
+        <strong>Contact Us regarding بارق - مواقيت الصلاة والقرآن (Bariq):</strong><br />
+        Email: <a class="inline" href="mailto:masarislamyapp@gmail.com">masarislamyapp@gmail.com</a>
+      </div>
+    </section>
+
+    <footer>
+      بارق - مواقيت الصلاة والقرآن (Bariq) &copy; 2026
+    </footer>
+  </div>
+</body>
+</html>
